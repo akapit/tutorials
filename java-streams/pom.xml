@@ -109,7 +109,7 @@
         <streamex.version>0.6.5</streamex.version>
         <joda.version>2.10</joda.version>
         <!-- testing -->
-        <assertj.version>3.6.1</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <asspectj.version>1.8.9</asspectj.version>
     </properties>
 </project>
